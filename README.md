@@ -1,4 +1,4 @@
-# Hi there! I'm Yuvaraja M 👋 🤖
+# Hi there! I'm Yuvaraja M 👋
 
 I am an **AI Engineer** who genuinely loves building production-grade Generative AI applications, advanced RAG frameworks, and multi-agent workflows. For me, AI isn't just a job requirement—it's my favorite sandbox to build, break, and scale intelligent systems. 🚀
 
@@ -27,15 +27,6 @@ I am an **AI Engineer** who genuinely loves building production-grade Generative
 
 *   **Agent Builder 🤖:** An enterprise AI chatbot platform where organizations can dynamically build, validate, and launch domain-specific automation agents with custom profiles.
 *   **E-Commerce AI Agent 🛒:** A context-aware shopping companion executing intent analysis and hybrid semantic search for real-time, highly personalized product discoveries.
-
----
-
-### 📈 GitHub Stats & Coding Activity
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Yuvaraja-M&show_icons=true&theme=visual_studio_dark&count_private=true" alt="Yuvaraja's GitHub Stats" width="48%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yuvaraja-M&layout=compact&theme=visual_studio_dark" alt="Top Languages" width="48%">
-</p>
 
 ---
 
